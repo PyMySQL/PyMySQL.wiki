@@ -1,1 +1,3 @@
-If you're on Python 3, you want to install PyMySQL3. Everyone else should just use plain old PyMySQL. You can install it from easy_install/pip, or from a source archive as posted on the Google Code page.
+You can install it from easy_install/pip, or from a source archive as posted on the Google Code page.
+
+`pip install PyMySQL`
